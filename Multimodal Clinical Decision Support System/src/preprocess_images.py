@@ -1,6 +1,6 @@
 import os
 import cv2
-import numpy as np 
+import numpy as np
 
 def resize_with_padding(img,target_size=(512,512)):
 

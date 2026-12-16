@@ -1,0 +1,84 @@
+{
+  "model": "Clinical 1D CNN Classifier",
+  "fusion_source": "fused",
+  "input_features": 256,
+  "test_macro_auroc": 0.9324661915686426,
+  "test_macro_map": 0.6644920648311108,
+  "test_macro_f1": 0.6333987335752431,
+  "test_mean_sensitivity": 0.7259642904769332,
+  "test_mean_specificity": 0.9192294983217826,
+  "per_class": [
+    {
+      "class_name": "Normal / No Finding",
+      "auroc": 0.9641685823754789,
+      "ap": 0.9325756912618693,
+      "f1": 0.8634686346863468,
+      "sensitivity": 0.936,
+      "specificity": 0.8888888888888888,
+      "positive_count": 125
+    },
+    {
+      "class_name": "Cardiomegaly",
+      "auroc": 0.9569240795047247,
+      "ap": 0.7866673502018623,
+      "f1": 0.7102803738317757,
+      "sensitivity": 0.8444444444444444,
+      "specificity": 0.9296187683284457,
+      "positive_count": 45
+    },
+    {
+      "class_name": "Pleural Effusion",
+      "auroc": 0.906093906093906,
+      "ap": 0.5082119038725886,
+      "f1": 0.5714285714285714,
+      "sensitivity": 0.6363636363636364,
+      "specificity": 0.9642857142857143,
+      "positive_count": 22
+    },
+    {
+      "class_name": "Pulmonary Atelectasis",
+      "auroc": 0.8988095238095237,
+      "ap": 0.6255591855216478,
+      "f1": 0.5736434108527132,
+      "sensitivity": 0.74,
+      "specificity": 0.875,
+      "positive_count": 50
+    },
+    {
+      "class_name": "Consolidation / Infiltrate / Pneumonia",
+      "auroc": 0.9495856353591161,
+      "ap": 0.412420376465907,
+      "f1": 0.47058823529411764,
+      "sensitivity": 0.5,
+      "specificity": 0.9585635359116023,
+      "positive_count": 24
+    },
+    {
+      "class_name": "Pulmonary Edema",
+      "auroc": 0.9606382978723405,
+      "ap": 0.45795821941216674,
+      "f1": 0.3870967741935484,
+      "sensitivity": 0.6,
+      "specificity": 0.9601063829787234,
+      "positive_count": 10
+    },
+    {
+      "class_name": "Opacity / Granuloma / Nodule",
+      "auroc": 0.8692412148511245,
+      "ap": 0.7005398066057991,
+      "f1": 0.6523605150214592,
+      "sensitivity": 0.6972477064220184,
+      "specificity": 0.8267148014440433,
+      "positive_count": 109
+    },
+    {
+      "class_name": "Degenerative / Thoracic Spine",
+      "auroc": 0.9542682926829269,
+      "ap": 0.8920039853070458,
+      "f1": 0.8383233532934131,
+      "sensitivity": 0.8536585365853658,
+      "specificity": 0.9506578947368421,
+      "positive_count": 82
+    }
+  ]
+}
