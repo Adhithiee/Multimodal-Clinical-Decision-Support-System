@@ -46,52 +46,7 @@ By leveraging **multimodal deep learning and feature fusion**, the system correl
 
 The platform uses a modular multimodal pipeline where unimodal feature extractors feed into a centralized cross-modal fusion engine:
 
-```mermaid
-flowchart TD
-    subgraph Modalities["1. Heterogeneous Patient Data Ingestion"]
-        M1["Medical Imaging\n(Chest X-Rays / Multi-View CXR)"]
-        M2["Clinical Notes & Reports\n(Findings, Impression, Indications)"]
-        M3["Laboratory Reports\n(Blood counts, Chemistry, Biomarkers)"]
-        M4["Vital Signs & Demographics\n(HR, BP, SpO2, Temp, Age)"]
-    end
-
-    subgraph Preprocessing["2. Preprocessing & Standardization"]
-        P1["Image Pipeline (preprocess_images.py)\nGrayscale • CLAHE • 512x512 Aspect Padding"]
-        P2["Text Pipeline (preprocess_text.py)\nRegex Redaction Cleaner • Section Parsing"]
-        P3["Tabular / Numeric Normalization\nOutlier Handling • Standard Scaling • Imputation"]
-        P4["Temporal & Demographic Encoding"]
-        M1 --> P1
-        M2 --> P2
-        M3 --> P3
-        M4 --> P4
-    end
-
-    subgraph Encoders["3. Unimodal Representation Learning (Phase 4)"]
-        E1["Vision Backbone\n(CNN / Vision Transformer)"]
-        E2["Clinical Text Backbone\n(ClinicalBERT / BioLinkBERT)"]
-        E3["Tabular / Lab Feature Encoder\n(Multi-Layer Perceptron / TabNet)"]
-        P1 --> E1
-        P2 --> E2
-        P3 --> E3
-        P4 --> E3
-    end
-
-    subgraph Fusion["4. Feature Fusion & Multimodal Modeling (Phase 5)"]
-        F1["Cross-Modal Attention & Fusion Network\n(Learns cross-modality correlations)"]
-        E1 --> F1
-        E2 --> F1
-        E3 --> F1
-    end
-
-    subgraph CDSS["5. Clinical Decision Support & Prediction (Phase 6-8)"]
-        O1["Differential Diagnosis & Risk Scores"]
-        O2["Visual Explainability (Grad-CAM Saliency)"]
-        O3["Cross-Modal Evidence & Summary Review"]
-        F1 --> O1
-        F1 --> O2
-        F1 --> O3
-    end
-```
+![alt text](image.png)
 
 ---
 
