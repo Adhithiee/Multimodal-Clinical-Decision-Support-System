@@ -1,0 +1,417 @@
+{
+  "Unimodal Text (Bio_ClinicalBERT)": {
+    "val_loss": 0.4907,
+    "test_macro_auroc": 0.9388,
+    "test_mAP": 0.702,
+    "test_macro_f1": 0.5959,
+    "test_micro_f1": 0.6723,
+    "test_sensitivity": 0.8076,
+    "training_time_sec": 8.7,
+    "per_class": [
+      {
+        "pathology": "Normal / No Finding",
+        "auroc": 0.957455938697318,
+        "mAP": 0.9073815094625655,
+        "f1_score": 0.8375451263537906,
+        "sensitivity": 0.928,
+        "specificity": 0.8620689655172413,
+        "support": 125
+      },
+      {
+        "pathology": "Cardiomegaly",
+        "auroc": 0.9549690452916259,
+        "mAP": 0.7907768774451394,
+        "f1_score": 0.582089552238806,
+        "sensitivity": 0.8666666666666667,
+        "specificity": 0.8533724340175953,
+        "support": 45
+      },
+      {
+        "pathology": "Pleural Effusion",
+        "auroc": 0.9351898101898102,
+        "mAP": 0.55675919466727,
+        "f1_score": 0.5,
+        "sensitivity": 0.7272727272727273,
+        "specificity": 0.9285714285714286,
+        "support": 22
+      },
+      {
+        "pathology": "Pulmonary Atelectasis",
+        "auroc": 0.91,
+        "mAP": 0.6755245849152612,
+        "f1_score": 0.5584415584415584,
+        "sensitivity": 0.86,
+        "specificity": 0.8184523809523809,
+        "support": 50
+      },
+      {
+        "pathology": "Consolidation / Infiltrate / Pneumonia",
+        "auroc": 0.9493554327808472,
+        "mAP": 0.4340300943208946,
+        "f1_score": 0.4927536231884058,
+        "sensitivity": 0.7083333333333334,
+        "specificity": 0.9226519337016574,
+        "support": 24
+      },
+      {
+        "pathology": "Pulmonary Edema",
+        "auroc": 0.961436170212766,
+        "mAP": 0.6010385916912664,
+        "f1_score": 0.3333333333333333,
+        "sensitivity": 0.7,
+        "specificity": 0.9335106382978723,
+        "support": 10
+      },
+      {
+        "pathology": "Opacity / Granuloma / Nodule",
+        "auroc": 0.8792766535289637,
+        "mAP": 0.7567537963564325,
+        "f1_score": 0.6768060836501901,
+        "sensitivity": 0.8165137614678899,
+        "specificity": 0.7653429602888087,
+        "support": 109
+      },
+      {
+        "pathology": "Degenerative / Thoracic Spine",
+        "auroc": 0.9624919768934531,
+        "mAP": 0.893557313247087,
+        "f1_score": 0.7865168539325843,
+        "sensitivity": 0.8536585365853658,
+        "specificity": 0.9144736842105263,
+        "support": 82
+      }
+    ]
+  },
+  "Unimodal Image (DenseNet + Regional)": {
+    "val_loss": 0.8567,
+    "test_macro_auroc": 0.8146,
+    "test_mAP": 0.4396,
+    "test_macro_f1": 0.4067,
+    "test_micro_f1": 0.437,
+    "test_sensitivity": 0.7899,
+    "training_time_sec": 18.3,
+    "per_class": [
+      {
+        "pathology": "Normal / No Finding",
+        "auroc": 0.7465747126436783,
+        "mAP": 0.6108981244022069,
+        "f1_score": 0.5874125874125874,
+        "sensitivity": 0.672,
+        "specificity": 0.7049808429118773,
+        "support": 125
+      },
+      {
+        "pathology": "Cardiomegaly",
+        "auroc": 0.9217986314760509,
+        "mAP": 0.5904527089134464,
+        "f1_score": 0.52,
+        "sensitivity": 0.8666666666666667,
+        "specificity": 0.8064516129032258,
+        "support": 45
+      },
+      {
+        "pathology": "Pleural Effusion",
+        "auroc": 0.8957292707292707,
+        "mAP": 0.4390638603766419,
+        "f1_score": 0.3177570093457944,
+        "sensitivity": 0.7727272727272727,
+        "specificity": 0.8131868131868132,
+        "support": 22
+      },
+      {
+        "pathology": "Pulmonary Atelectasis",
+        "auroc": 0.8597023809523809,
+        "mAP": 0.47597327309298526,
+        "f1_score": 0.42592592592592593,
+        "sensitivity": 0.92,
+        "specificity": 0.6428571428571429,
+        "support": 50
+      },
+      {
+        "pathology": "Consolidation / Infiltrate / Pneumonia",
+        "auroc": 0.7744014732965009,
+        "mAP": 0.23989392308323482,
+        "f1_score": 0.21686746987951808,
+        "sensitivity": 0.75,
+        "specificity": 0.6574585635359116,
+        "support": 24
+      },
+      {
+        "pathology": "Pulmonary Edema",
+        "auroc": 0.9340425531914894,
+        "mAP": 0.28856863074254374,
+        "f1_score": 0.29508196721311475,
+        "sensitivity": 0.9,
+        "specificity": 0.8882978723404256,
+        "support": 10
+      },
+      {
+        "pathology": "Opacity / Granuloma / Nodule",
+        "auroc": 0.6254429834729904,
+        "mAP": 0.4146085576240012,
+        "f1_score": 0.4318936877076412,
+        "sensitivity": 0.5963302752293578,
+        "specificity": 0.5415162454873647,
+        "support": 109
+      },
+      {
+        "pathology": "Degenerative / Thoracic Spine",
+        "auroc": 0.7593068035943518,
+        "mAP": 0.4570379342753753,
+        "f1_score": 0.4584717607973422,
+        "sensitivity": 0.8414634146341463,
+        "specificity": 0.506578947368421,
+        "support": 82
+      }
+    ]
+  },
+  "Early Concatenation Fusion": {
+    "val_loss": 0.5059,
+    "test_macro_auroc": 0.9431,
+    "test_mAP": 0.6963,
+    "test_macro_f1": 0.6457,
+    "test_micro_f1": 0.6999,
+    "test_sensitivity": 0.8662,
+    "training_time_sec": 22.1,
+    "per_class": [
+      {
+        "pathology": "Normal / No Finding",
+        "auroc": 0.9576704980842912,
+        "mAP": 0.9063757091460022,
+        "f1_score": 0.8475836431226765,
+        "sensitivity": 0.912,
+        "specificity": 0.8850574712643678,
+        "support": 125
+      },
+      {
+        "pathology": "Cardiomegaly",
+        "auroc": 0.9723688497882047,
+        "mAP": 0.8479039406314549,
+        "f1_score": 0.6991869918699187,
+        "sensitivity": 0.9555555555555556,
+        "specificity": 0.8973607038123167,
+        "support": 45
+      },
+      {
+        "pathology": "Pleural Effusion",
+        "auroc": 0.9345654345654345,
+        "mAP": 0.605763443639605,
+        "f1_score": 0.48717948717948717,
+        "sensitivity": 0.8636363636363636,
+        "specificity": 0.8983516483516484,
+        "support": 22
+      },
+      {
+        "pathology": "Pulmonary Atelectasis",
+        "auroc": 0.9223214285714286,
+        "mAP": 0.6403654507129729,
+        "f1_score": 0.5521472392638037,
+        "sensitivity": 0.9,
+        "specificity": 0.7976190476190477,
+        "support": 50
+      },
+      {
+        "pathology": "Consolidation / Infiltrate / Pneumonia",
+        "auroc": 0.9643186003683241,
+        "mAP": 0.5381072620224444,
+        "f1_score": 0.5789473684210527,
+        "sensitivity": 0.9166666666666666,
+        "specificity": 0.9171270718232044,
+        "support": 24
+      },
+      {
+        "pathology": "Pulmonary Edema",
+        "auroc": 0.9622340425531914,
+        "mAP": 0.41478502036995096,
+        "f1_score": 0.5,
+        "sensitivity": 0.8,
+        "specificity": 0.9627659574468085,
+        "support": 10
+      },
+      {
+        "pathology": "Opacity / Granuloma / Nodule",
+        "auroc": 0.8740767727618984,
+        "mAP": 0.7401899823207277,
+        "f1_score": 0.6842105263157895,
+        "sensitivity": 0.7155963302752294,
+        "specificity": 0.851985559566787,
+        "support": 109
+      },
+      {
+        "pathology": "Degenerative / Thoracic Spine",
+        "auroc": 0.9571164955070603,
+        "mAP": 0.8771707844560189,
+        "f1_score": 0.8160919540229885,
+        "sensitivity": 0.8658536585365854,
+        "specificity": 0.930921052631579,
+        "support": 82
+      }
+    ]
+  },
+  "Cross-Modal Attention (CMA)": {
+    "val_loss": 0.4679,
+    "test_macro_auroc": 0.9447,
+    "test_mAP": 0.7154,
+    "test_macro_f1": 0.6097,
+    "test_micro_f1": 0.6661,
+    "test_sensitivity": 0.8689,
+    "training_time_sec": 27.2,
+    "per_class": [
+      {
+        "pathology": "Normal / No Finding",
+        "auroc": 0.9544827586206897,
+        "mAP": 0.8977801432057614,
+        "f1_score": 0.8340080971659919,
+        "sensitivity": 0.824,
+        "specificity": 0.9272030651340997,
+        "support": 125
+      },
+      {
+        "pathology": "Cardiomegaly",
+        "auroc": 0.9721733463668947,
+        "mAP": 0.8493313088085348,
+        "f1_score": 0.7428571428571429,
+        "sensitivity": 0.8666666666666667,
+        "specificity": 0.9384164222873901,
+        "support": 45
+      },
+      {
+        "pathology": "Pleural Effusion",
+        "auroc": 0.9400599400599401,
+        "mAP": 0.5879486142878823,
+        "f1_score": 0.47058823529411764,
+        "sensitivity": 0.9090909090909091,
+        "specificity": 0.8818681318681318,
+        "support": 22
+      },
+      {
+        "pathology": "Pulmonary Atelectasis",
+        "auroc": 0.9430357142857144,
+        "mAP": 0.7471115312117023,
+        "f1_score": 0.5086705202312138,
+        "sensitivity": 0.88,
+        "specificity": 0.7648809523809523,
+        "support": 50
+      },
+      {
+        "pathology": "Consolidation / Infiltrate / Pneumonia",
+        "auroc": 0.9479742173112339,
+        "mAP": 0.4244161551995883,
+        "f1_score": 0.46,
+        "sensitivity": 0.9583333333333334,
+        "specificity": 0.8535911602209945,
+        "support": 24
+      },
+      {
+        "pathology": "Pulmonary Edema",
+        "auroc": 0.9675531914893617,
+        "mAP": 0.5995026814144461,
+        "f1_score": 0.38095238095238093,
+        "sensitivity": 0.8,
+        "specificity": 0.9361702127659575,
+        "support": 10
+      },
+      {
+        "pathology": "Opacity / Granuloma / Nodule",
+        "auroc": 0.8700361010830325,
+        "mAP": 0.7339658692120824,
+        "f1_score": 0.6715867158671587,
+        "sensitivity": 0.8348623853211009,
+        "specificity": 0.7436823104693141,
+        "support": 109
+      },
+      {
+        "pathology": "Degenerative / Thoracic Spine",
+        "auroc": 0.9619303594351732,
+        "mAP": 0.883313262852747,
+        "f1_score": 0.8089887640449438,
+        "sensitivity": 0.8780487804878049,
+        "specificity": 0.9210526315789473,
+        "support": 82
+      }
+    ]
+  },
+  "Multimodal Transformer Fusion (Proposed)": {
+    "val_loss": 0.4655,
+    "test_macro_auroc": 0.9428,
+    "test_mAP": 0.691,
+    "test_macro_f1": 0.6461,
+    "test_micro_f1": 0.7086,
+    "test_sensitivity": 0.8625,
+    "training_time_sec": 59.5,
+    "per_class": [
+      {
+        "pathology": "Normal / No Finding",
+        "auroc": 0.9655478927203065,
+        "mAP": 0.9292205233455003,
+        "f1_score": 0.850909090909091,
+        "sensitivity": 0.936,
+        "specificity": 0.8735632183908046,
+        "support": 125
+      },
+      {
+        "pathology": "Cardiomegaly",
+        "auroc": 0.9698273053111763,
+        "mAP": 0.8238354452912164,
+        "f1_score": 0.7155963302752294,
+        "sensitivity": 0.8666666666666667,
+        "specificity": 0.9266862170087976,
+        "support": 45
+      },
+      {
+        "pathology": "Pleural Effusion",
+        "auroc": 0.9234515484515485,
+        "mAP": 0.5885141470079467,
+        "f1_score": 0.5142857142857142,
+        "sensitivity": 0.8181818181818182,
+        "specificity": 0.9175824175824175,
+        "support": 22
+      },
+      {
+        "pathology": "Pulmonary Atelectasis",
+        "auroc": 0.9184523809523809,
+        "mAP": 0.6662582529420135,
+        "f1_score": 0.5301204819277109,
+        "sensitivity": 0.88,
+        "specificity": 0.7857142857142857,
+        "support": 50
+      },
+      {
+        "pathology": "Consolidation / Infiltrate / Pneumonia",
+        "auroc": 0.9501611418047882,
+        "mAP": 0.4295256541274821,
+        "f1_score": 0.55,
+        "sensitivity": 0.9166666666666666,
+        "specificity": 0.9060773480662984,
+        "support": 24
+      },
+      {
+        "pathology": "Pulmonary Edema",
+        "auroc": 0.9656914893617021,
+        "mAP": 0.44499924662925444,
+        "f1_score": 0.4444444444444444,
+        "sensitivity": 0.8,
+        "specificity": 0.9521276595744681,
+        "support": 10
+      },
+      {
+        "pathology": "Opacity / Granuloma / Nodule",
+        "auroc": 0.8820918756003047,
+        "mAP": 0.7443089256099589,
+        "f1_score": 0.6982758620689655,
+        "sensitivity": 0.7431192660550459,
+        "specificity": 0.8483754512635379,
+        "support": 109
+      },
+      {
+        "pathology": "Degenerative / Thoracic Spine",
+        "auroc": 0.9675465340179717,
+        "mAP": 0.9011157995926173,
+        "f1_score": 0.8651685393258427,
+        "sensitivity": 0.9390243902439024,
+        "specificity": 0.9375,
+        "support": 82
+      }
+    ]
+  }
+}

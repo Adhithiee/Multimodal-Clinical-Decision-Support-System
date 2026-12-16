@@ -26,3 +26,17 @@ documentation/
 **/indiana_projections.csv
 **/indiana_reports.csv
 **/processed_dataset.csv
+
+AGENTS.md
+.agents/rules/no_comments.md
+
+# Extracted feature tensors, checkpoints, and generated summaries
+extracted_features/*.pt
+extracted_features/*.pth
+extracted_features/*.csv
+models/
+*.pt
+*.pth
+
+# Backup copy folder in git root (if keeping .git in parent directory)
+Multimodal Clinical Decision Support System copy/

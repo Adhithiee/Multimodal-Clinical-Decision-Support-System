@@ -1,0 +1,101 @@
+uid,suspected_condition,target_organ,has_lesion,num_lesions,lesion_area_px,organ_area_px,organ_involvement_pct,primary_bbox_x,primary_bbox_y,primary_bbox_w,primary_bbox_h,laterality
+1,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+2,Cardiomegaly,heart,True,1,2538,16916,15.0,296,225,75,65,Left Lung
+3,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+4,Lung Opacity / Nodule,lung,True,2,7865,99622,7.89,294,385,117,37,Left Lung
+5,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+6,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+7,Pulmonary Atelectasis,lung,True,1,12108,88648,13.66,361,181,93,200,Left Lung
+8,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+9,Lung Opacity / Nodule,lung,True,2,7307,114216,6.4,338,85,69,75,Bilateral
+10,Lung Opacity / Nodule,lung,True,3,11569,97198,11.9,451,295,14,68,Bilateral
+11,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+12,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+13,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+14,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+15,Lung Opacity / Nodule,lung,True,3,2554,106878,2.39,195,379,24,16,Bilateral
+16,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+17,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+18,Pleural Effusion,lung,True,3,14008,112440,12.46,225,196,16,30,Bilateral
+19,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+20,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+21,Lung Opacity / Nodule,lung,True,2,6244,71909,8.68,319,107,65,90,Bilateral
+22,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+23,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+24,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+25,Pleural Effusion,lung,True,3,11672,74322,15.7,188,266,69,64,Bilateral
+26,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+27,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+28,Pulmonary Atelectasis,lung,True,2,14318,82795,17.29,75,180,47,198,Bilateral
+29,Cardiomegaly,heart,True,1,2895,17749,16.31,262,213,79,77,Left Lung
+30,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+31,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+32,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+33,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+34,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+35,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+36,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+37,Lung Opacity / Nodule,lung,True,1,1176,79263,1.48,370,121,35,79,Left Lung
+38,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+39,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+40,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+41,Lung Opacity / Nodule,lung,True,3,10272,97054,10.58,328,354,42,36,Bilateral
+42,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+43,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+44,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+45,Cardiomegaly,heart,True,1,1797,28670,6.27,358,292,65,86,Left Lung
+46,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+47,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+48,Lung Opacity / Nodule,lung,True,2,637,99718,0.64,329,197,14,23,Bilateral
+49,Lung Opacity / Nodule,lung,True,3,8865,82200,10.78,352,361,24,23,Bilateral
+50,Cardiomegaly,heart,True,1,1286,21490,5.98,338,249,83,54,Left Lung
+51,Lung Opacity / Nodule,lung,True,2,1930,113088,1.71,299,256,21,24,Left Lung
+52,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+53,Pulmonary Atelectasis,lung,True,3,9777,63806,15.32,96,259,50,121,Bilateral
+54,Pulmonary Atelectasis,lung,True,3,18456,72679,25.39,281,281,14,56,Bilateral
+55,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+56,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+57,Lung Opacity / Nodule,lung,True,1,8171,53317,15.33,299,94,116,149,Left Lung
+58,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+59,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+60,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+61,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+62,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+63,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+64,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+65,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+66,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+67,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+68,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+69,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+70,Lung Opacity / Nodule,lung,True,1,4198,105562,3.98,149,59,98,67,Right Lung
+71,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+72,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+73,Pleural Effusion,lung,True,3,10566,80129,13.19,260,253,21,30,Bilateral
+74,Lung Opacity / Nodule,lung,False,0,0,0,0.0,0,0,0,0,None
+75,Lung Opacity / Nodule,lung,True,3,3410,115885,2.94,294,394,31,21,Bilateral
+76,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+77,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+78,Pulmonary Atelectasis,lung,True,4,12704,100233,12.67,73,274,69,50,Bilateral
+79,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+80,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+81,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+82,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+83,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+84,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+85,Lung Opacity / Nodule,lung,True,3,15499,140793,11.01,352,389,97,94,Bilateral
+86,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+87,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+88,Cardiomegaly,heart,False,0,0,0,0.0,0,0,0,0,None
+89,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+90,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+91,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+92,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+93,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+94,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+95,Lung Opacity / Nodule,lung,True,4,5271,97615,5.4,99,419,86,26,Bilateral
+96,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+97,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+98,Pulmonary Atelectasis,lung,True,1,7924,59125,13.4,320,173,81,146,Left Lung
+99,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None
+100,Normal / No Acute Finding,lung,False,0,0,0,0.0,0,0,0,0,None

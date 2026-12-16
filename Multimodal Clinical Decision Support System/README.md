@@ -4,7 +4,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-Image%20Processing-green.svg)](https://opencv.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458.svg)](https://pandas.pydata.org/)
-[![Project Status](https://img.shields.io/badge/Phase-3%20Preprocessing%20Pipeline-orange.svg)]()
+[![Project Status](https://img.shields.io/badge/Phase-5%20Feature%20Fusion%20Pipeline-success.svg)]()
 [![Domain](https://img.shields.io/badge/Domain-Healthcare%20AI%20%7C%20CDSS-red.svg)]()
 
 ---
@@ -125,10 +125,10 @@ The project follows a structured 9-month development lifecycle:
 | :--- | :--- | :--- | :--- | :---: |
 | **Phase 1: Problem Definition & Research** | **July** | Literature survey, research gap identification, multimodal architecture analysis, clinical requirements definition | Project Proposal & Requirements Spec | Completed |
 | **Phase 2: Dataset Collection & Analysis** | **August** | Dataset identification (Indiana CXR, clinical narratives, clinical parameters), format exploration, ingestion strategy | Curated Raw Datasets | Completed |
-| **Phase 3: Data Preprocessing Pipeline** | **September** | Image standardization (CLAHE, 512x512 padding), regex text de-identification cleaning, multimodal alignment, train/val/test splits | Clean, Ready-to-Use Multimodal Dataset | **Current Phase** |
-| **Phase 4: Individual Modal Models** | **October** | Develop unimodal feature extractors: Image (CNN/ViT), Text (ClinicalBERT/BioBERT), Tabular Labs/Vitals; unimodal baseline evaluation | Validated Unimodal Feature Extractors | Upcoming |
-| **Phase 5: Feature Fusion Module** | **November** | Design multimodal fusion architecture (cross-attention, tensor fusion, concatenation), learn inter-modal relationships | Functional Multimodal Model | Upcoming |
-| **Phase 6: Prediction & Decision Support** | **December** | Multi-task disease classification, clinical risk prediction, report cross-verification, confidence score calibration | Clinical Prediction Engine | Upcoming |
+| **Phase 3: Data Preprocessing Pipeline** | **September** | Image standardization (CLAHE, 512x512 padding), regex text de-identification cleaning, multimodal alignment, train/val/test splits | Clean, Ready-to-Use Multimodal Dataset | Completed |
+| **Phase 4: Individual Modal Models** | **October** | Develop unimodal feature extractors: Image (DenseNet-121), Text (Bio_ClinicalBERT), Anatomical Segmentation (Attention U-Net), Morphometrics | Validated Unimodal Feature Extractors | Completed |
+| **Phase 5: Feature Fusion Module** | **November** | Design multimodal fusion architecture (Cross-Modal Transformer, CMA, Concatenation), learn inter-modal relationships | Functional Multimodal Model (`fused_features.pt`) | Completed |
+| **Phase 6: Prediction & Decision Support** | **December** | Multi-task disease classification, clinical risk prediction, report cross-verification, confidence score calibration | Clinical Prediction Engine | **Current Phase** |
 | **Phase 7: Testing & Performance Evaluation** | **January** | Comprehensive evaluation (AUROC, F1, sensitivity/specificity), ablation studies vs. unimodal baselines, robustness testing | Experimental Benchmark Report | Upcoming |
 | **Phase 8: User Interface & Integration** | **February** | Interactive clinical dashboard development, backend model serving, clinician workflow validation | Integrated Doctor Assistance Web App | Upcoming |
 | **Phase 9: Documentation & Deployment** | **March** | Technical documentation, final project report, user guide, production containerization/deployment | Complete Production Deliverable | Upcoming |
